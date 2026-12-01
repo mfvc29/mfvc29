@@ -36,8 +36,6 @@
 | 💜 **[Ayni Warmi](https://github.com/mfvc29/AYNI-WARMI)** | Plataforma contra la brecha salarial de género, hecha en equipo para el DAT4CCIÓN 2026 a partir de microdatos del INEI. | [Demo](https://ayni-warmi.vercel.app) · [Código](https://github.com/mfvc29/AYNI-WARMI) |
 | 📐 **[SessionBoard](https://github.com/mfvc29/session-board)** | Pizarra colaborativa en tiempo real para dar clases de matemáticas: el alumno entra con un código de 4 dígitos. Angular + Firebase. | [Código](https://github.com/mfvc29/session-board) |
 | 🖼️ **[QuitaFondos Studio](https://github.com/mfvc29/quitafondos-studio)** | Elimina fondos blancos de imágenes y permite retocarlas a mano, píxel a píxel. | [Demo](https://quitafondos-studio.vercel.app) · [Código](https://github.com/mfvc29/quitafondos-studio) |
-| 📖 **[Pokédex multijuego](https://github.com/mfvc29/pokedex)** | Pokédex en español para 21 juegos: dex regional, evoluciones, ubicaciones y debilidades por generación. Funciona sin conexión. | [Demo](https://pokedex-three-puce-73.vercel.app) · [Código](https://github.com/mfvc29/pokedex) |
-| 🏝️ **[Catálogo ACNL](https://github.com/mfvc29/acnl-ids)** | Buscador de IDs de objetos de Animal Crossing: New Leaf – Welcome amiibo. | [Demo](https://acnl-ids.vercel.app) · [Código](https://github.com/mfvc29/acnl-ids) |
 | 💸 **[Gestión de gastos](https://github.com/mfvc29/gestion_gastos)** | Registra los gastos leyendo las notificaciones del banco. Angular + Flutter + Firebase. | [Código](https://github.com/mfvc29/gestion_gastos) |
 
 ### 🔎 Datos y automatización
